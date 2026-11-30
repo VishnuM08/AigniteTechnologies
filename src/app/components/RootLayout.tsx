@@ -7,14 +7,12 @@ import { BackToTop } from "./BackToTop";
 import { ThemeToggle } from "./ThemeToggle";
 import { SoundToggle } from "./SoundToggle";
 import { LoadingScreen } from "./LoadingScreen";
-import { CustomCursor } from "./CustomCursor";
 
 export function RootLayout() {
   return (
     <>
       <ScrollRestoration />
       <LoadingScreen />
-      <CustomCursor />
 
       <ScrollProgress />
       <Navigation />
